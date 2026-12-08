@@ -80,7 +80,7 @@ class Matplotlib_Visualizer:
                     buf = BytesIO()
                     fig.savefig(buf, format='jpg', dpi=Matplotlib_Visualizer.default_dpi)
                     buf.seek(0)
-                    rr.log(file_prefix, rr.ImageEncoded(contents=buf, format=rr.ImageFormat.JPEG))
+                    rr.log(file_prefix, rr.EncodedImage(contents=buf, media_type="image/jpeg"))
         implement.calls = 0         #type: ignore   # PyRight does not support this.
         return implement
     
