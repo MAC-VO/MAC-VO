@@ -92,7 +92,7 @@ class Rerun_Visualizer:
             "/".join(rerun_path.split("/")[:-1]),
             rr.Transform3D(
                 translation=frame_position,
-                rotation=rr.datatypes.Quaternion(xyzw=frame_rotation),
+                rotation=rr.Quaternion(xyzw=frame_rotation),
             ),
         )
         rr.log(
