@@ -30,7 +30,6 @@ class Rerun_Visualizer:
     def init_connect(application_id: str):
         assert rr is not None, "Can't initialize rerun since rerun is not installed or have incorrect version."
         rr.init(application_id, spawn=True)
-        rr.connect_tcp()
         rr.log("/", rr.ViewCoordinates(xyz=rr.ViewCoordinates.FRD), static=True)
     
     @staticmethod
