@@ -7,7 +7,7 @@ tqdm
 rich
 einops
 timm==0.9.12
-rerun-sdk==0.21.0
+rerun-sdk[numpy1]==0.46.0
 yacs
 torch==2.4.0
 numpy<2.0.0
