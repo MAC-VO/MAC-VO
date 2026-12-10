@@ -192,7 +192,7 @@ We used [the Rerun](https://rerun.io) visualizer to visualize 3D space including
 
   1. Install the same version of the `rerun_sdk` python package on both your machine (with GUI) and remote headless environment. Also setup a port forwarding from remote port `9876` to your local machine port `9876`.
   2. Start a rerun server by rerun --serve-grpc & on the headless machine
-  3. On your machine (with GUI), run rerun --connect rerun+http://localhost:9876/proxy to connect to the remote visualization server. With `rerun_sdk` older than 0.23 (Python 3.10 with `numpy<2`), use port `9877`, rerun --serve-web, and rerun ws://localhost:9877 instead.
+  3. On your machine (with GUI), run rerun --connect rerun+http://localhost:9876/proxy to connect to the remote visualization server.
   4. On the headless machine, run
       ```bash
       $ python MACVO.py --useRR --odom [ODOM_CONFIG] --data [DATA_CONFIG]
