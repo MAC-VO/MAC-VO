@@ -34,7 +34,7 @@ RUN sudo pip3 install --upgrade pip
 RUN sudo pip3 install --no-cache-dir pypose>=0.6.8  
 RUN sudo pip3 install --no-cache-dir opencv-python-headless evo 
 RUN sudo pip3 install --no-cache-dir matplotlib tabulate tqdm rich cupy-cuda12x einops 
-RUN sudo pip3 install --no-cache-dir timm==0.9.12 rerun-sdk==0.39.0 yacs 
+RUN sudo pip3 install --no-cache-dir timm==0.9.12 rerun-sdk==0.46.0 yacs 
 RUN sudo pip3 install --no-cache-dir numpy 
 RUN sudo pip3 install --no-cache-dir pyyaml wandb pillow scipy flow_vis h5py 
 RUN sudo pip3 install --no-cache-dir xformers==0.0.27.post2 onnx
