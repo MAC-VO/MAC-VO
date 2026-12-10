@@ -17,10 +17,7 @@ from Utility.Timer import Timer
 
 
 def VisualizeRerunCallback(frame: StereoFrame, system: MACVO, pb: ColoredTqdm):
-    if hasattr(rr, "set_time"):
-        rr.set_time("frame_idx", sequence=frame.frame_idx)
-    else:   # rerun-sdk < 0.23, which pip picks on Python 3.10 with numpy < 2
-        rr.set_time_sequence("frame_idx", frame.frame_idx)  #type: ignore
+    rr.set_time("frame_idx", sequence=frame.frame_idx)
     
     # Non-key frame does not need visualization
     if system.graph.frames.data["need_interp"][-1]: return
